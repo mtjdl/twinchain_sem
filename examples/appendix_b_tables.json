@@ -1,0 +1,113 @@
+{
+  "bandwidth_loss_grid_B32": [
+    {
+      "scenario": "1M/0%",
+      "Residual": "13.2 \u00b1 0.5",
+      "PCA": "9.6 \u00b1 0.3",
+      "Top-k": "14.6 \u00b1 0.7",
+      "Quantized": "10.1 \u00b1 0.3",
+      "TwinChain-Sem": "8.7 \u00b1 0.3"
+    },
+    {
+      "scenario": "1M/5%",
+      "Residual": "13.6 \u00b1 0.6",
+      "PCA": "10.1 \u00b1 0.4",
+      "Top-k": "16.2 \u00b1 0.8",
+      "Quantized": "10.7 \u00b1 0.4",
+      "TwinChain-Sem": "9.0 \u00b1 0.3"
+    },
+    {
+      "scenario": "1M/10%",
+      "Residual": "14.1 \u00b1 0.6",
+      "PCA": "10.8 \u00b1 0.4",
+      "Top-k": "18.0 \u00b1 0.9",
+      "Quantized": "11.5 \u00b1 0.4",
+      "TwinChain-Sem": "9.5 \u00b1 0.3"
+    },
+    {
+      "scenario": "256k/0%",
+      "Residual": "13.8 \u00b1 0.6",
+      "PCA": "10.4 \u00b1 0.4",
+      "Top-k": "16.9 \u00b1 0.8",
+      "Quantized": "11.2 \u00b1 0.4",
+      "TwinChain-Sem": "9.2 \u00b1 0.3"
+    },
+    {
+      "scenario": "256k/5%",
+      "Residual": "14.5 \u00b1 0.6",
+      "PCA": "11.2 \u00b1 0.5",
+      "Top-k": "19.1 \u00b1 1.0",
+      "Quantized": "12.2 \u00b1 0.5",
+      "TwinChain-Sem": "9.9 \u00b1 0.4"
+    },
+    {
+      "scenario": "256k/10%",
+      "Residual": "15.3 \u00b1 0.7",
+      "PCA": "12.4 \u00b1 0.6",
+      "Top-k": "21.6 \u00b1 1.1",
+      "Quantized": "13.7 \u00b1 0.6",
+      "TwinChain-Sem": "10.8 \u00b1 0.4"
+    },
+    {
+      "scenario": "64k/0%",
+      "Residual": "15.0 \u00b1 0.7",
+      "PCA": "12.0 \u00b1 0.6",
+      "Top-k": "20.3 \u00b1 1.0",
+      "Quantized": "13.2 \u00b1 0.6",
+      "TwinChain-Sem": "10.5 \u00b1 0.4"
+    },
+    {
+      "scenario": "64k/5%",
+      "Residual": "16.0 \u00b1 0.8",
+      "PCA": "13.4 \u00b1 0.7",
+      "Top-k": "24.0 \u00b1 1.3",
+      "Quantized": "15.1 \u00b1 0.7",
+      "TwinChain-Sem": "11.8 \u00b1 0.5"
+    },
+    {
+      "scenario": "64k/10%",
+      "Residual": "17.2 \u00b1 0.9",
+      "PCA": "15.1 \u00b1 0.8",
+      "Top-k": "28.6 \u00b1 1.6",
+      "Quantized": "17.3 \u00b1 0.8",
+      "TwinChain-Sem": "13.6 \u00b1 0.6"
+    }
+  ],
+  "drift_metrics": [
+    {
+      "regime": "Gradual wear",
+      "metric": "Steady MAE",
+      "TwinChain-Sem": "8.9 \u00b1 0.3",
+      "No drift adaptation": "9.6 \u00b1 0.3",
+      "No network adaptation": "9.2 \u00b1 0.3"
+    },
+    {
+      "regime": "Regime switch",
+      "metric": "Steady MAE",
+      "TwinChain-Sem": "9.7 \u00b1 0.3",
+      "No drift adaptation": "10.8 \u00b1 0.4",
+      "No network adaptation": "10.1 \u00b1 0.4"
+    },
+    {
+      "regime": "Abrupt drift",
+      "metric": "Time-to-recover (epochs)",
+      "TwinChain-Sem": "8.1 \u00b1 0.7",
+      "No drift adaptation": "19.6 \u00b1 1.3",
+      "No network adaptation": "12.4 \u00b1 1.0"
+    },
+    {
+      "regime": "Abrupt drift",
+      "metric": "Peak MAE overshoot",
+      "TwinChain-Sem": "+2.9 \u00b1 0.4",
+      "No drift adaptation": "+6.8 \u00b1 0.6",
+      "No network adaptation": "+4.2 \u00b1 0.5"
+    },
+    {
+      "regime": "Mixed drift",
+      "metric": "MAE-AUC (window)",
+      "TwinChain-Sem": "112 \u00b1 9",
+      "No drift adaptation": "196 \u00b1 13",
+      "No network adaptation": "143 \u00b1 11"
+    }
+  ]
+}

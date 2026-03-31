@@ -1,0 +1,40 @@
+default:
+  feature_dim: 64
+  num_assets: 20
+  min_length: 180
+  max_length: 260
+  sigma_health: 0.015
+  sigma_feature: 0.040
+  regimes: 3
+  omega: 0.10
+  events:
+    - kind: gradual_wear
+      start_frac: 0.60
+      end_frac: 0.82
+      delta_alpha: 0.18
+    - kind: regime_switch
+      epoch_frac: 0.55
+      from_regime: 0
+      to_regime: 2
+    - kind: abrupt
+      epoch_frac: 0.72
+      magnitude: 0.45
+      affected_dims: 12
+mixed:
+  feature_dim: 64
+  num_assets: 20
+  min_length: 180
+  max_length: 260
+  sigma_health: 0.015
+  sigma_feature: 0.040
+  regimes: 3
+  omega: 0.10
+  events:
+    - kind: regime_switch
+      epoch_frac: 0.50
+      from_regime: 1
+      to_regime: 2
+    - kind: abrupt
+      epoch_frac: 0.68
+      magnitude: 0.50
+      affected_dims: 16

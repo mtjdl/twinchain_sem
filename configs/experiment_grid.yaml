@@ -1,0 +1,19 @@
+bandwidth_loss_grid:
+  budget_bytes: 32
+  scenarios:
+    - {name: "1M/0%", profile: nominal}
+    - {name: "1M/5%", profile: oneM_loss5}
+    - {name: "1M/10%", profile: oneM_loss10}
+    - {name: "256k/0%", profile: bw256_loss0}
+    - {name: "256k/5%", profile: bw256_loss5}
+    - {name: "256k/10%", profile: bw256_loss10}
+    - {name: "64k/0%", profile: bw64_loss0}
+    - {name: "64k/5%", profile: bw64_loss5}
+    - {name: "64k/10%", profile: bw64_loss10}
+
+drift_suite:
+  regimes:
+    - gradual_wear
+    - regime_switch
+    - abrupt
+    - mixed

@@ -1,0 +1,46 @@
+profiles:
+  nominal:
+    bandwidth_kbps: 1000
+    loss_percent: 0
+    latency_ms: 400
+    burst_kbit: 32
+  oneM_loss5:
+    bandwidth_kbps: 1000
+    loss_percent: 5
+    latency_ms: 400
+    burst_kbit: 32
+  oneM_loss10:
+    bandwidth_kbps: 1000
+    loss_percent: 10
+    latency_ms: 400
+    burst_kbit: 32
+  bw256_loss0:
+    bandwidth_kbps: 256
+    loss_percent: 0
+    latency_ms: 600
+    burst_kbit: 16
+  bw256_loss5:
+    bandwidth_kbps: 256
+    loss_percent: 5
+    latency_ms: 600
+    burst_kbit: 16
+  bw256_loss10:
+    bandwidth_kbps: 256
+    loss_percent: 10
+    latency_ms: 600
+    burst_kbit: 16
+  bw64_loss0:
+    bandwidth_kbps: 64
+    loss_percent: 0
+    latency_ms: 800
+    burst_kbit: 8
+  bw64_loss5:
+    bandwidth_kbps: 64
+    loss_percent: 5
+    latency_ms: 800
+    burst_kbit: 8
+  bw64_loss10:
+    bandwidth_kbps: 64
+    loss_percent: 10
+    latency_ms: 800
+    burst_kbit: 8

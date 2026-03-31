@@ -1,0 +1,28 @@
+raw:
+  feature_dim: 64
+  bits_per_value: 32
+
+representative_budget_32:
+  header_bytes: 2
+  methods:
+    residual:
+      descriptors: 12
+      bits_per_descriptor: 16
+      extra_meta_bytes: 6
+    pca:
+      rank: 14
+      bits_per_coeff: 16
+      extra_meta_bytes: 2
+    topk:
+      k: 10
+      bits_per_value: 16
+      feature_dim: 64
+      extra_meta_bytes: 0
+    quantized:
+      retained_dim: 28
+      bits_per_value: 8
+      scale_bytes: 2
+    semantic:
+      latent_dim: 30
+      bits_per_value: 8
+      semantic_meta_bytes: 0

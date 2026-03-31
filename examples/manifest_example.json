@@ -1,0 +1,23 @@
+{
+  "version_id": "epoch_0042",
+  "asset_group": "turbofan_fd001",
+  "payload_budget_bytes": 32,
+  "update_form": "semantic",
+  "participants": [
+    "edge_01",
+    "edge_02",
+    "edge_05"
+  ],
+  "aggregator": "trimmed_mean",
+  "rul_metric": {
+    "name": "MAE",
+    "value": 8.7
+  },
+  "drift_context": {
+    "regime": "abrupt",
+    "event_epoch": 41
+  },
+  "model_digest": "sha256:placeholder_model_digest",
+  "created_at": "2026-03-31T09:00:00Z",
+  "manifest_digest": "5dc58a68e22071ff7fdbe71f986a33f69fe42d846081fca1f03356ba5d979487"
+}

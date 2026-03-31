@@ -1,0 +1,127 @@
+{
+  "profile": "default",
+  "assets": [
+    {
+      "asset_id": "asset_00",
+      "length": 243,
+      "alpha": 1.0057501826790545
+    },
+    {
+      "asset_id": "asset_01",
+      "length": 239,
+      "alpha": 1.0588490796160148
+    },
+    {
+      "asset_id": "asset_02",
+      "length": 213,
+      "alpha": 0.9656201903344596
+    },
+    {
+      "asset_id": "asset_03",
+      "length": 185,
+      "alpha": 0.9333051373815037
+    },
+    {
+      "asset_id": "asset_04",
+      "length": 219,
+      "alpha": 0.9872925669353926
+    },
+    {
+      "asset_id": "asset_05",
+      "length": 255,
+      "alpha": 1.0562527138717972
+    },
+    {
+      "asset_id": "asset_06",
+      "length": 257,
+      "alpha": 1.055288628947898
+    },
+    {
+      "asset_id": "asset_07",
+      "length": 236,
+      "alpha": 1.1314796191830192
+    },
+    {
+      "asset_id": "asset_08",
+      "length": 200,
+      "alpha": 0.9020359662130184
+    },
+    {
+      "asset_id": "asset_09",
+      "length": 243,
+      "alpha": 1.0164329596811024
+    },
+    {
+      "asset_id": "asset_10",
+      "length": 183,
+      "alpha": 0.9373722483430399
+    },
+    {
+      "asset_id": "asset_11",
+      "length": 189,
+      "alpha": 0.907202779339563
+    },
+    {
+      "asset_id": "asset_12",
+      "length": 239,
+      "alpha": 0.9524627729939101
+    },
+    {
+      "asset_id": "asset_13",
+      "length": 186,
+      "alpha": 0.9776703725628676
+    },
+    {
+      "asset_id": "asset_14",
+      "length": 245,
+      "alpha": 1.1389188817092533
+    },
+    {
+      "asset_id": "asset_15",
+      "length": 207,
+      "alpha": 0.9970518121155989
+    },
+    {
+      "asset_id": "asset_16",
+      "length": 189,
+      "alpha": 1.081479137187252
+    },
+    {
+      "asset_id": "asset_17",
+      "length": 187,
+      "alpha": 0.963899752234309
+    },
+    {
+      "asset_id": "asset_18",
+      "length": 227,
+      "alpha": 1.1938675074424407
+    },
+    {
+      "asset_id": "asset_19",
+      "length": 251,
+      "alpha": 1.094221616589255
+    }
+  ],
+  "feature_dim": 64,
+  "seed_file": "configs/seeds.yaml",
+  "events": [
+    {
+      "kind": "gradual_wear",
+      "start_frac": 0.6,
+      "end_frac": 0.82,
+      "delta_alpha": 0.18
+    },
+    {
+      "kind": "regime_switch",
+      "epoch_frac": 0.55,
+      "from_regime": 0,
+      "to_regime": 2
+    },
+    {
+      "kind": "abrupt",
+      "epoch_frac": 0.72,
+      "magnitude": 0.45,
+      "affected_dims": 12
+    }
+  ]
+}
